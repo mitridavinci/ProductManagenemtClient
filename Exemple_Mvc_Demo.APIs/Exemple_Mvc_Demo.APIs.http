@@ -1,0 +1,6 @@
+@Exemple_Mvc_Demo.APIs_HostAddress = http://localhost:5286
+
+GET {{Exemple_Mvc_Demo.APIs_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
